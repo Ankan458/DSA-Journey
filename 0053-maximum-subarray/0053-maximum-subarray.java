@@ -4,15 +4,13 @@ class Solution {
         int currSum = 0;
 
         for(int num : nums) {
-            currSum += num;
-
-            if(currSum > maxSum) {
-                maxSum = currSum;
-            }
-
             if(currSum < 0) {
                 currSum = 0;
             }
+
+            currSum += num;
+
+            maxSum = Math.max(maxSum, currSum);
         }
 
         return maxSum;
