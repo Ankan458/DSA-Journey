@@ -2,10 +2,10 @@ class Solution {
     public int maxFrequency(int[] nums, int k) {
         Arrays.sort(nums);
 
-        int left = 0, res = 1;
+        int left = 0, right = 0, res = 1;
         long sum = 0;
 
-        for(int right = 0; right < nums.length; ++right) {
+        while(right < nums.length) {
             sum += nums[right];
 
             while((long)nums[right] * (right - left + 1) - sum > k) {
@@ -14,6 +14,7 @@ class Solution {
             }
 
             res = Math.max(res, right - left + 1);
+            right++;
         }
 
         return res;
