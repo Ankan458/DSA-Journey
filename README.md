@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Array
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Ankan458/DSA-Journey/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Ankan458/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0053-maximum-subarray](https://github.com/Ankan458/DSA-Journey/tree/master/0053-maximum-subarray) |
 | [0118-pascals-triangle](https://github.com/Ankan458/DSA-Journey/tree/master/0118-pascals-triangle) |
@@ -151,6 +152,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0001-two-sum](https://github.com/Ankan458/DSA-Journey/tree/master/0001-two-sum) |
 | [0049-group-anagrams](https://github.com/Ankan458/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0128-longest-consecutive-sequence](https://github.com/Ankan458/DSA-Journey/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/Ankan458/DSA-Journey/tree/master/0141-linked-list-cycle) |
