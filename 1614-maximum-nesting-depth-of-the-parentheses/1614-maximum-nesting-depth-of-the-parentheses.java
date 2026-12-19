@@ -1,19 +1,19 @@
 class Solution {
     public int maxDepth(String s) {
-        int maxCount = 0, count = 0;
+        int maxDepth = 0, depth = 0;
 
         for(char ch : s.toCharArray()) {
             if(ch == '(') {
-                count++;
+                depth++;
             }
 
             if(ch == ')') {
-                count--;
+                depth--;
             }
 
-            maxCount = Math.max(maxCount, count);
+            maxDepth = Math.max(maxDepth, depth);
         }
 
-        return maxCount;
+        return maxDepth;
     }
 }
