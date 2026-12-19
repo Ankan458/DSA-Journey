@@ -1,0 +1,18 @@
+class Solution(object):
+    def removeOuterParentheses(self, s):
+        res = []
+        depth = 0
+
+        for ch in s:
+            if ch == '(':
+                if depth > 0:
+                    res.append(ch)
+
+                depth += 1
+            elif ch == ')':
+                depth -=1
+
+                if depth > 0: 
+                    res.append(ch)
+        
+        return ''.join(res)
