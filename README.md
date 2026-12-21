@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/Ankan458/DSA-Journey/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/Ankan458/DSA-Journey/tree/master/0049-group-anagrams) |
 | [0058-length-of-last-word](https://github.com/Ankan458/DSA-Journey/tree/master/0058-length-of-last-word) |
+| [0214-shortest-palindrome](https://github.com/Ankan458/DSA-Journey/tree/master/0214-shortest-palindrome) |
 | [0389-find-the-difference](https://github.com/Ankan458/DSA-Journey/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/Ankan458/DSA-Journey/tree/master/0392-is-subsequence) |
 | [0451-sort-characters-by-frequency](https://github.com/Ankan458/DSA-Journey/tree/master/0451-sort-characters-by-frequency) |
@@ -299,4 +300,28 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/Ankan458/DSA-Journey/tree/master/0169-majority-element) |
+## Rolling Hash
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ankan458/DSA-Journey/tree/master/0214-shortest-palindrome) |
+## String Matching
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ankan458/DSA-Journey/tree/master/0214-shortest-palindrome) |
+## Hash Function
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ankan458/DSA-Journey/tree/master/0214-shortest-palindrome) |
+## Manacher
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ankan458/DSA-Journey/tree/master/0214-shortest-palindrome) |
+## Z Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ankan458/DSA-Journey/tree/master/0214-shortest-palindrome) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0214-shortest-palindrome](https://github.com/Ankan458/DSA-Journey/tree/master/0214-shortest-palindrome) |
 <!---LeetCode Topics End-->
