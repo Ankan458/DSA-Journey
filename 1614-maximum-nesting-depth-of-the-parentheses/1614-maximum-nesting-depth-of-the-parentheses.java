@@ -6,8 +6,7 @@ class Solution {
             if(ch == '(') {
                 depth++;
             }
-
-            if(ch == ')') {
+            else if(ch == ')') {
                 depth--;
             }
 
