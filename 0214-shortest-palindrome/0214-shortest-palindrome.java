@@ -12,7 +12,7 @@ class Solution {
 
         String rev = str.toString();
 
-        for(int i = 0; i <= rev.length(); i++) {
+        for(int i = 0; i < rev.length(); i++) {
             if(s.startsWith(rev.substring(i))) {
                 return rev.substring(0, i) + s;
             }
