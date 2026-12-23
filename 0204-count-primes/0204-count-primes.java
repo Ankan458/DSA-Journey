@@ -1,8 +1,6 @@
 class Solution {
     public int countPrimes(int n) {
         if(n < 2) return 0;
-        
-        int count = 0;
 
         boolean[] isPrime = new boolean[n];
         Arrays.fill(isPrime, true);
@@ -10,14 +8,18 @@ class Solution {
         isPrime[0] = false;
         isPrime[1] = false;
 
-        for(int i = 2; i < n; i++) {
+        for(int i = 2; i * i < n; i++) {
             if(isPrime[i]) {
-                count++;
-
-                for(int j = i * 2; j < n; j += i) {
+                for(int j = i * i; j < n; j += i) {
                     isPrime[j] = false;
                 }
             }
+        }
+
+        int count = 0;
+
+        for(int i = 2; i < n; i++) {
+            if(isPrime[i]) count++;
         }
 
         return count;
