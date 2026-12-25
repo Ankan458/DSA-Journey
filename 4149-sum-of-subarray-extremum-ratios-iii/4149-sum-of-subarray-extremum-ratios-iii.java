@@ -1,19 +1,15 @@
 class Solution {
     public long extremumRatioSum(int[] nums) {
-        long ans = 0;
-        int c = 0;
+        long sum = 0;
+        int run = 0;
 
         for(int i = 0; i < nums.length; i++) {
-            if(i > 0 && nums[i] == nums[i - 1]) {
-                c++;
-            }
-            else {
-                c = 1;
-            }
+            if(i > 0 && nums[i] == nums[i - 1]) run++;
+            else run = 1;
 
-            ans += c;
+            sum += run;
         }
 
-        return ans;
+        return sum;
     }
 }
