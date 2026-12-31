@@ -20,8 +20,8 @@ class Solution {
             len++;
         }
 
-        if(k % len == 0) return head;
-        k = k % len;
+        k %=len;
+        if(k == 0) return head;
 
         tail.next = head;
 
