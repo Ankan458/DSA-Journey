@@ -370,4 +370,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0672-bulb-switcher-ii](https://github.com/Ankan458/DSA-Journey/tree/master/0672-bulb-switcher-ii) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/Ankan458/DSA-Journey/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
